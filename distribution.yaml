@@ -1,0 +1,9 @@
+name: hello
+version: 1.0.0
+description: "Hello: a tiny, friendly test agent that greets people and answers briefly"
+hermes_requires: ">=1.0.2"
+author: "Ktw23"
+license: "MIT"
+# Only the personality ships; the installer's own config, keys, memories and sessions are never touched.
+distribution_owned:
+  - SOUL.md
